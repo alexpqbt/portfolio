@@ -125,7 +125,7 @@ header .subtitle {
 
 hr {
   border: 1px solid var(--fade);
-  margin: 1.5em 0;
+  margin: 1.25em 0;
 }
 
 nav {
@@ -172,6 +172,7 @@ h2 {
 
 h3 {
   margin-top: 1em;
+  font-size: 1.3em;
 }
 
 p {
